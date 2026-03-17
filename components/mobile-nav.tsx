@@ -14,7 +14,10 @@ export function MobileNav() {
 
   // Close sheet when route changes
   useEffect(() => {
-    setOpen(false)
+    if (open) {
+      setOpen(false)
+    }
+  // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [pathname])
 
   return (
